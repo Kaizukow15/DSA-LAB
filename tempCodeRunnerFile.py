@@ -1,0 +1,2 @@
+insertNodeAtTheEnd('pink')
+insertNodeAtTheEnd('blue')
